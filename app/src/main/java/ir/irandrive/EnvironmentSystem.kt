@@ -190,6 +190,7 @@ class EnvironmentSystem {
     }
 
     var biome = Biome.TEHRAN
+        private set
     private val chunks = HashMap<Int, WorldChunk>()
     private var lastQuality: GraphicsQuality? = null
 
